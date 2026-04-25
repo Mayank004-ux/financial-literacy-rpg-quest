@@ -1,10 +1,10 @@
-💰 Financial Literacy RPG
+## Financial Literacy RPG
 
 A gamified full-stack web application designed to teach financial literacy through an engaging RPG-style experience. Users complete quests, earn XP and gold, level up, and compete on a leaderboard.
 
 ---
 
-🚀 Features
+## Features
 
 - 🔐 User Authentication (JWT-based login system)
 - 🎯 Daily Quest System
@@ -16,7 +16,7 @@ A gamified full-stack web application designed to teach financial literacy throu
 
 ---
 
-🛠 Tech Stack
+## Tech Stack
 
 - Frontend: React (Vite)
 - Backend: Node.js + Express
@@ -25,7 +25,7 @@ A gamified full-stack web application designed to teach financial literacy throu
 
 ---
 
-📂 Project Structure
+## Project Structure
 
 financial-literacy-rpg-quest/
 │
@@ -62,12 +62,12 @@ npm run dev
 
 
 
-📌 Project Objective
+## Project Objective
 
 To make financial education interactive and engaging by using gamification techniques such as quests, rewards, and progression systems.
 
 ---
 
-👨‍💻 Author
+## Author
 
 Mayank Khare
